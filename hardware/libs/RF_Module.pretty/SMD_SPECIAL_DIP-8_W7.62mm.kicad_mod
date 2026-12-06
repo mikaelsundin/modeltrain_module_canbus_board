@@ -1,0 +1,271 @@
+(footprint "SMD_SPECIAL_DIP-8_W7.62mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
+	(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
+	(property "Reference" "U2"
+		(at 3.81 -2.33 180)
+		(layer "F.SilkS")
+		(uuid "15923b1d-9a53-45b2-b174-eee8f36ee6f2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "ISO1050DUB"
+		(at 3.81 9.95 180)
+		(layer "F.Fab")
+		(uuid "8f49feaf-3830-495b-862d-085e235886b9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "http://www.ti.com/lit/ds/symlink/iso1050.pdf"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ce1d5086-db3c-4852-b41e-b3302250dbd3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Isolated CAN Transceiver, SOP-8"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "545bb63b-67a7-41e2-af56-ed7e9c812d86")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "package/DIP/legacy"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "01a0ee55-270b-481d-ae67-19d235dfb1bb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "SOP*6.62x9.15mm*P2.54mm*")
+	(sheetname "/")
+	(sheetfile "canbus_board_v1.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 1.16 -1.33)
+		(end 1.16 8.95)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "90a2cb29-0162-4765-875d-b072ca17aafa")
+	)
+	(fp_line
+		(start 1.16 8.95)
+		(end 6.46 8.95)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "60491e8a-e855-4c19-9829-82788c0dfc6d")
+	)
+	(fp_line
+		(start 2.81 -1.33)
+		(end 1.16 -1.33)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "61017bb8-a8cb-4b3c-a6ea-3808867c9653")
+	)
+	(fp_line
+		(start 6.46 -1.33)
+		(end 4.81 -1.33)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b319f91e-103d-4bfc-a295-6462aa24256a")
+	)
+	(fp_line
+		(start 6.46 8.95)
+		(end 6.46 -1.33)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "80367d88-942c-4c1b-b608-df2d5a8186c3")
+	)
+	(fp_arc
+		(start 4.81 -1.33)
+		(mid 3.81 -0.33)
+		(end 2.81 -1.33)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1ddeab79-4a9f-4771-b3db-40f27eacc1aa")
+	)
+	(fp_rect
+		(start -1.06 -1.52)
+		(end 8.67 9.14)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "05d7e6cb-1a21-44b0-bd48-d1061b1d2296")
+	)
+	(fp_line
+		(start 0.635 -0.27)
+		(end 1.635 -1.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8127eb3c-8763-4b74-a110-c7a815e09431")
+	)
+	(fp_line
+		(start 0.635 8.89)
+		(end 0.635 -0.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ea800a84-7836-4f4f-a595-31ea5ef65978")
+	)
+	(fp_line
+		(start 1.635 -1.27)
+		(end 6.985 -1.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "13c8c6d3-5aa3-4818-b111-da17429ec397")
+	)
+	(fp_line
+		(start 6.985 -1.27)
+		(end 6.985 8.89)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "101951f3-5910-4e8a-9797-9df181eac210")
+	)
+	(fp_line
+		(start 6.985 8.89)
+		(end 0.635 8.89)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "39b222d3-c1b2-4faf-899c-452c6beac7e5")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 4.01 3.11 270)
+		(layer "F.Fab")
+		(uuid "6a80dfcd-3c87-4378-ad82-1e4a591f31e9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(point
+		(at 3.81 3.81)
+		(size 1.27)
+		(layer "F.Fab")
+		(uuid "6cb34a63-829b-4f0f-b9e0-d87fd4d7cd6a")
+	)
+	(pad "1" smd roundrect
+		(at -0.635 0.254)
+		(size 3 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0)
+		(chamfer_ratio 0.2)
+		(chamfer top_left)
+		(uuid "b0db8e97-5aea-4302-afc2-614876049513")
+	)
+	(pad "2" smd rect
+		(at -0.635 2.54)
+		(size 3 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c727b960-61b2-4b87-8317-ceb31b6e6123")
+	)
+	(pad "3" smd rect
+		(at -0.635 5.08)
+		(size 3 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c7da189d-9d7b-4f40-97e9-803d0790de15")
+	)
+	(pad "4" smd rect
+		(at -0.635 7.366)
+		(size 3 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a4cf8434-ffac-44f2-9c9a-4fa7c4c5dd55")
+	)
+	(pad "5" smd rect
+		(at 8.255 7.366)
+		(size 3 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c978a5db-94b4-4f7c-8e98-3a00e8b85e52")
+	)
+	(pad "6" smd rect
+		(at 8.255 5.08)
+		(size 3 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d4f0660d-4d40-4f68-b54a-b6d8a9eed7aa")
+	)
+	(pad "7" smd rect
+		(at 8.255 2.54)
+		(size 3 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7216c141-e02b-400e-b8cb-6d017ddc1dda")
+	)
+	(pad "8" smd rect
+		(at 8.255 0.254)
+		(size 3 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bf70798f-b480-4f61-8deb-29369c32c202")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-8_W7.62mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

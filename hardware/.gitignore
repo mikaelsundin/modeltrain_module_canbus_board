@@ -1,0 +1,10 @@
+#gerber output folder
+*/out/*
+
+#kicad backup files
+*/*-backups
+
+**/.history
+**/fp-info-cache
+
+**/~*.lck
