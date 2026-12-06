@@ -1,0 +1,36 @@
+config:
+  can:
+    tx_pin: 10
+    rx_pin: 8
+    enable_pin:
+      pin: 2
+      inverted: true
+    
+
+channels:
+  ######################################
+  # Turnout 0
+  - channel: 0
+    instant: 0
+    states:
+      - value_pwm: 500
+        event_on: ["00.00.00.00.00.00.00.01", "00.00.00.00.00.00.00.02", 101]
+        event_next: ["00.00.00.00.00.00.00.03"]
+        publish_busy: 10
+        publish_done: 11
+      - value_pwm: 2500
+        event_on: ["00.00.00.00.00.00.00.04"]
+        event_next: ["00.00.00.00.00.00.00.05"]
+        publish_busy: 12
+        publish_done: 13
+        
+  ######################################
+  # Turnout 1
+  - channel: 1
+    instant: 1
+    states:
+      - value_pwm: 600
+        event_on: ["00.00.00.00.00.00.00.06"]
+        event_next: ["00.00.00.00.00.00.00.07"]
+        publish_busy: 20
+        publish_done: 21
